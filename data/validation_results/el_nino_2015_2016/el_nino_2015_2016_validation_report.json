@@ -1,0 +1,364 @@
+{
+  "validation_info": {
+    "event": "El Niño 2015-2016",
+    "validation_date": "2025-09-14T15:21:48.093165",
+    "data_period": "2015-2016",
+    "total_records": 28
+  },
+  "el_nino_reference": {
+    "name": "El Niño 2015-2016",
+    "strength": "Very Strong",
+    "peak_period": [
+      "2015-10",
+      "2016-01"
+    ],
+    "full_period": [
+      "2015-03",
+      "2016-05"
+    ],
+    "peak_sst_anomaly": 3.0,
+    "global_impacts": {
+      "temperature": "Record global temperatures",
+      "precipitation": "Severe droughts and floods",
+      "regions_affected": [
+        "Pacific",
+        "Americas",
+        "Australia",
+        "Southeast Asia"
+      ]
+    },
+    "comparison_events": [
+      "1997-1998",
+      "1982-1983"
+    ]
+  },
+  "detection_results": {
+    "scores": "[ 1  1  1  1  1  1  1  1  1  1  1  1  1  1 -1  1  1 -1 -1  1  1  1  1  1\n  1  1  1  1]",
+    "probabilities": "[-0.38898848 -0.48784916 -0.41503346 -0.39664552 -0.45281048 -0.37273559\n -0.38898848 -0.58914247 -0.36939582 -0.36900655 -0.36939582 -0.38187027\n -0.36939582 -0.4521358  -0.76302397 -0.38898848 -0.42964664 -0.74416916\n -0.75849184 -0.41613475 -0.47523303 -0.44417141 -0.36939582 -0.58903835\n -0.57028745 -0.38898848 -0.4039819  -0.40436374]",
+    "anomalies_detected": "3",
+    "total_samples": 28,
+    "anomaly_rate": 0.10714285714285714
+  },
+  "regional_analysis": {
+    "country_statistics": {
+      "UKR": {
+        "mean_value": 0.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "MDA": {
+        "mean_value": 66.86,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "LUX": {
+        "mean_value": -11.65,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "NGA": {
+        "mean_value": 1.27,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "NFK": {
+        "mean_value": 23.73,
+        "std_value": 33.559287835113544,
+        "count": 2,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "GBR": {
+        "mean_value": 3.36,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "BEL": {
+        "mean_value": 0.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "WSM": {
+        "mean_value": 366.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "NRU": {
+        "mean_value": 0.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "ARE": {
+        "mean_value": 0.61,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "BLR": {
+        "mean_value": 0.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "SMR": {
+        "mean_value": 8.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "PRK": {
+        "mean_value": 0.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "KEN": {
+        "mean_value": 96.74,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "JPN": {
+        "mean_value": 331.05,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "JEY": {
+        "mean_value": 0.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "PRY": {
+        "mean_value": 74.54,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "AFG": {
+        "mean_value": 5042.52,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "CHN": {
+        "mean_value": 7.77,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "ROU": {
+        "mean_value": 11.02,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "ISR": {
+        "mean_value": 109.26,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "SVK": {
+        "mean_value": 33.16,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "NPL": {
+        "mean_value": 0.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2016,
+        "max_year": 2016
+      },
+      "SLV": {
+        "mean_value": 365.0,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "BFA": {
+        "mean_value": 290.6,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "PNG": {
+        "mean_value": 6.84,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      },
+      "COL": {
+        "mean_value": 8.25,
+        "std_value": NaN,
+        "count": 1,
+        "min_year": 2015,
+        "max_year": 2015
+      }
+    },
+    "extreme_countries": {
+      "AFG": 5042.52
+    }
+  },
+  "validation_metrics": {
+    "detection_performance": {
+      "anomaly_detection_rate": 0.10714285714285714,
+      "total_anomalies": "3",
+      "data_coverage": 0.028
+    },
+    "temporal_coverage": {
+      "years_covered": [
+        2015,
+        2016
+      ],
+      "data_points_2015": 14,
+      "data_points_2016": 14
+    },
+    "indicator_analysis": {
+      "by_type": {
+        "WB_CCKP_HD45": {
+          "mean_value": 0.0,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_HURS": {
+          "mean_value": 66.86,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_TNN": {
+          "mean_value": -11.65,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_HI37": {
+          "mean_value": 1.27,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_RX1DAY": {
+          "mean_value": 51.72,
+          "std_value": 21.016346019229893,
+          "count": 3
+        },
+        "WB_CCKP_R20MM": {
+          "mean_value": 1.9849999999999999,
+          "std_value": 1.9445436482630056,
+          "count": 2
+        },
+        "WB_CCKP_HD30": {
+          "mean_value": 2.75,
+          "std_value": 4.763139720814412,
+          "count": 3
+        },
+        "WB_CCKP_TR": {
+          "mean_value": 366.0,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_TR29": {
+          "mean_value": 0.0,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_HI39": {
+          "mean_value": 0.0,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_CSDI": {
+          "mean_value": 8.0,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_HI41": {
+          "mean_value": 0.0,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_HDD65": {
+          "mean_value": 2569.63,
+          "std_value": 3497.1945762568034,
+          "count": 2
+        },
+        "WB_CCKP_ID": {
+          "mean_value": 348.025,
+          "std_value": 24.006275221283282,
+          "count": 2
+        },
+        "WB_CCKP_TASMIN": {
+          "mean_value": 9.395,
+          "std_value": 2.2980970388562794,
+          "count": 2
+        },
+        "WB_CCKP_R95PTOT": {
+          "mean_value": 109.26,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_HD50": {
+          "mean_value": 0.0,
+          "std_value": NaN,
+          "count": 1
+        },
+        "WB_CCKP_TR26": {
+          "mean_value": 145.3,
+          "std_value": 205.48523061281074,
+          "count": 2
+        },
+        "WB_CCKP_R50MM": {
+          "mean_value": 6.84,
+          "std_value": NaN,
+          "count": 1
+        }
+      },
+      "high_variability": {
+        "WB_CCKP_HDD65": 3497.1945762568034,
+        "WB_CCKP_TR26": 205.48523061281074,
+        "WB_CCKP_ID": 24.0062752212833,
+        "WB_CCKP_RX1DAY": 21.016346019229893,
+        "WB_CCKP_HD30": 4.763139720814412
+      }
+    }
+  },
+  "conclusions": {
+    "anomaly_detection": "Tasa moderada de anomalías, parcialmente consistente con El Niño",
+    "temporal_coverage": "Cobertura temporal completa del evento El Niño 2015-2016",
+    "data_coverage": "Cobertura de datos adecuada (2.8%)"
+  }
+}

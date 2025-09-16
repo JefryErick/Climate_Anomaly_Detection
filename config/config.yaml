@@ -1,0 +1,160 @@
+# ClimateAnomalyDetector Configuration
+
+# Data Configuration
+data:
+  era5_data_path: "data/raw/era5/"
+  processed_data_path: "data/processed/"
+  results_path: "data/results/"
+  
+  # Dataset parameters
+  countries: 235
+  variables: 39
+  temporal_range:
+    start_year: 1950
+    end_year: 2023
+  
+  # Data splits
+  splits:
+    train:
+      start: 1950
+      end: 2000
+    validation:
+      start: 2001
+      end: 2010
+    test:
+      start: 2011
+      end: 2023
+
+# Model Configuration
+model:
+  # Spatial Isolation Forest
+  spatial:
+    n_estimators: 100
+    contamination: 0.1
+    max_samples: "auto"
+    max_features: 1.0
+    bootstrap: false
+    n_jobs: -1
+    random_state: 42
+    
+  # Temporal LSTM-Autoencoder
+  temporal:
+    sequence_length: 24  # months
+    latent_dim: 64
+    lstm_units: [128, 64, 32]
+    dropout_rate: 0.2
+    learning_rate: 0.001
+    batch_size: 32
+    epochs: 100
+    early_stopping_patience: 10
+    
+  # Ensemble Fusion
+  ensemble:
+    spatial_weight: 0.6
+    temporal_weight: 0.4
+    threshold_method: "dynamic"
+    confidence_threshold: 0.8
+
+# Processing Configuration
+processing:
+  # Distributed processing
+  spark:
+    app_name: "ClimateAnomalyDetector"
+    master: "local[*]"
+    executor_memory: "8g"
+    driver_memory: "4g"
+    max_result_size: "2g"
+    
+  # Streaming
+  kafka:
+    bootstrap_servers: "localhost:9092"
+    topic: "era5-climate-data"
+    group_id: "cad-consumer-group"
+    
+  # Caching
+  redis:
+    host: "localhost"
+    port: 6379
+    db: 0
+    
+  # Batch processing
+  batch_size: 10000
+  n_workers: 8
+  chunk_size: 1000
+
+# Evaluation Configuration
+evaluation:
+  metrics:
+    - precision
+    - recall
+    - f1_score
+    - auc_roc
+    - accuracy
+    
+  cross_validation:
+    n_folds: 5
+    shuffle: true
+    random_state: 42
+    
+  # Performance benchmarks
+  benchmarks:
+    max_latency_ms: 500
+    min_throughput_records_per_hour: 1000000
+    max_memory_gb_per_node: 8
+    min_precision: 0.85
+    min_recall: 0.80
+    max_false_positive_rate: 0.05
+
+# Alert Configuration
+alerts:
+  severity_levels:
+    low: 0.3
+    medium: 0.5
+    high: 0.7
+    critical: 0.9
+    
+  notification:
+    email_enabled: false
+    webhook_enabled: true
+    webhook_url: "http://localhost:8080/alerts"
+    
+  geographic_clustering:
+    enabled: true
+    min_cluster_size: 3
+    max_distance_km: 500
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/cad.log"
+  max_file_size: "10MB"
+  backup_count: 5
+
+# Experiment Tracking
+experiment:
+  mlflow:
+    tracking_uri: "file:./mlruns"
+    experiment_name: "climate_anomaly_detection"
+    
+  wandb:
+    project: "climate-anomaly-detector"
+    entity: "climate-research"
+    
+  save_models: true
+  save_predictions: true
+  save_metrics: true
+
+# Hardware Configuration
+hardware:
+  cluster:
+    nodes: 8
+    cores_per_node: 32
+    memory_per_node_gb: 128
+    storage_per_node_tb: 2
+    network_speed_gbps: 10
+    
+  gpu:
+    enabled: false
+    devices: []
+    memory_fraction: 0.8
